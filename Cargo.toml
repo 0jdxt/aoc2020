@@ -1,0 +1,14 @@
+[package]
+name = "aoc2020"
+version = "0.1.0"
+authors = ["Jay <jytrn@protonmail.com>"]
+edition = "2018"
+
+[dependencies]
+aoc-runner = "0.3.0"
+aoc-runner-derive = "0.3.0"
+bitvec = "0.19.4"
+num-traits = "0.2.14"
+proc-macro2 = "1.0.24"
+syn = { version = "1.0.56", features = ["parsing"] }
+
